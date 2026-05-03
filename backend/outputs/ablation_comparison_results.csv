@@ -1,0 +1,4 @@
+model,family,status,epochs_run,square_side_before_resize,backend,val_accuracy,val_f1_macro,val_roc_auc_ovr,test_accuracy,test_f1_macro,test_roc_auc_ovr
+ResNet50,deep_resnet,trained,1.0,8.0,tf.keras.applications,0.0625,0.04139497604409885,0.5412324528781842,0.0875,0.053942447293114155,0.5386603106154743
+ResNet152,deep_resnet,trained,1.0,8.0,tf.keras.applications,0.0390625,0.028835978835978833,0.47806312155896996,0.04375,0.02403799903799904,0.5013242138960847
+ResNet18,deep_resnet,trained,1.0,8.0,custom_keras,0.0625,0.015632515632515633,0.5031361548819501,0.04375,0.0040650406504065045,0.5409925117707901

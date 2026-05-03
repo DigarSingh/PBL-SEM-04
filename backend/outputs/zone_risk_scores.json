@@ -1,0 +1,205 @@
+[
+  {
+    "State": "agra",
+    "District": "agra",
+    "risk_score": 19.69055807235327,
+    "crime_per_100k": 0.00034194992829065824,
+    "risk_level": "Low"
+  },
+  {
+    "State": "ahmedabad",
+    "District": "ahmedabad",
+    "risk_score": 31.955585680885832,
+    "crime_per_100k": 0.0007237386831782864,
+    "risk_level": "Medium"
+  },
+  {
+    "State": "bangalore",
+    "District": "bangalore",
+    "risk_score": 62.4854539454357,
+    "crime_per_100k": 0.0015105555084684416,
+    "risk_level": "High"
+  },
+  {
+    "State": "bhopal",
+    "District": "bhopal",
+    "risk_score": 18.065205307093215,
+    "crime_per_100k": 0.00031871061277575916,
+    "risk_level": "Low"
+  },
+  {
+    "State": "chennai",
+    "District": "chennai",
+    "risk_score": 41.51405293112865,
+    "crime_per_100k": 0.0009561318383272774,
+    "risk_level": "Medium"
+  },
+  {
+    "State": "delhi",
+    "District": "delhi",
+    "risk_score": 78.05390198339965,
+    "crime_per_100k": 0.0024002893024674364,
+    "risk_level": "High"
+  },
+  {
+    "State": "faridabad",
+    "District": "faridabad",
+    "risk_score": 14.891030238026046,
+    "crime_per_100k": 0.00018713764598839806,
+    "risk_level": "Low"
+  },
+  {
+    "State": "ghaziabad",
+    "District": "ghaziabad",
+    "risk_score": 15.256866235479805,
+    "crime_per_100k": 0.00028932947816049385,
+    "risk_level": "Low"
+  },
+  {
+    "State": "hyderabad",
+    "District": "hyderabad",
+    "risk_score": 45.70950292993674,
+    "crime_per_100k": 0.0010856080247674297,
+    "risk_level": "Medium"
+  },
+  {
+    "State": "indore",
+    "District": "indore",
+    "risk_score": 20.443496871365955,
+    "crime_per_100k": 0.00030875090612651664,
+    "risk_level": "Low"
+  },
+  {
+    "State": "jaipur",
+    "District": "jaipur",
+    "risk_score": 30.58410985178929,
+    "crime_per_100k": 0.00063078142111869,
+    "risk_level": "Medium"
+  },
+  {
+    "State": "kalyan",
+    "District": "kalyan",
+    "risk_score": 14.341160212288532,
+    "crime_per_100k": 0.0001699374947026997,
+    "risk_level": "Low"
+  },
+  {
+    "State": "kanpur",
+    "District": "kanpur",
+    "risk_score": 23.37471235771559,
+    "crime_per_100k": 0.00046810621251439625,
+    "risk_level": "Low"
+  },
+  {
+    "State": "kolkata",
+    "District": "kolkata",
+    "risk_score": 48.55559975673379,
+    "crime_per_100k": 0.001115487144715157,
+    "risk_level": "Medium"
+  },
+  {
+    "State": "lucknow",
+    "District": "lucknow",
+    "risk_score": 25.28748139619835,
+    "crime_per_100k": 0.0005643833767904068,
+    "risk_level": "Medium"
+  },
+  {
+    "State": "ludhiana",
+    "District": "ludhiana",
+    "risk_score": 17.50450155422764,
+    "crime_per_100k": 0.00032535041720858747,
+    "risk_level": "Low"
+  },
+  {
+    "State": "meerut",
+    "District": "meerut",
+    "risk_score": 17.0453949524746,
+    "crime_per_100k": 0.00020566794230685706,
+    "risk_level": "Low"
+  },
+  {
+    "State": "mumbai",
+    "District": "mumbai",
+    "risk_score": 70.78852496476331,
+    "crime_per_100k": 0.0018226263168113726,
+    "risk_level": "High"
+  },
+  {
+    "State": "nagpur",
+    "District": "nagpur",
+    "risk_score": 20.745316955107658,
+    "crime_per_100k": 0.0004183076792681839,
+    "risk_level": "Low"
+  },
+  {
+    "State": "nashik",
+    "District": "nashik",
+    "risk_score": 12.4795329220108,
+    "crime_per_100k": 0.00017246018355793547,
+    "risk_level": "Low"
+  },
+  {
+    "State": "patna",
+    "District": "patna",
+    "risk_score": 23.16746412686854,
+    "crime_per_100k": 0.00036518924380555737,
+    "risk_level": "Low"
+  },
+  {
+    "State": "pune",
+    "District": "pune",
+    "risk_score": 44.933316158326626,
+    "crime_per_100k": 0.0010258497848719748,
+    "risk_level": "Medium"
+  },
+  {
+    "State": "rajkot",
+    "District": "rajkot",
+    "risk_score": 14.927590134856088,
+    "crime_per_100k": 0.00017246018355793544,
+    "risk_level": "Low"
+  },
+  {
+    "State": "srinagar",
+    "District": "srinagar",
+    "risk_score": 12.833192864166316,
+    "crime_per_100k": 0.0001603512770528038,
+    "risk_level": "Low"
+  },
+  {
+    "State": "surat",
+    "District": "surat",
+    "risk_score": 23.643280240603847,
+    "crime_per_100k": 0.000484705723596467,
+    "risk_level": "Low"
+  },
+  {
+    "State": "thane",
+    "District": "thane",
+    "risk_score": 17.603394197016897,
+    "crime_per_100k": 0.0002888314928280317,
+    "risk_level": "Low"
+  },
+  {
+    "State": "varanasi",
+    "District": "varanasi",
+    "risk_score": 20.350135406674248,
+    "crime_per_100k": 0.00017429486636174327,
+    "risk_level": "Low"
+  },
+  {
+    "State": "vasai",
+    "District": "vasai",
+    "risk_score": 9.94201644889944,
+    "crime_per_100k": 0.00013556267383691144,
+    "risk_level": "Low"
+  },
+  {
+    "State": "visakhapatnam",
+    "District": "visakhapatnam",
+    "risk_score": 24.42965501927435,
+    "crime_per_100k": 0.00036518924380555737,
+    "risk_level": "Low"
+  }
+]
